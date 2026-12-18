@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fr" data-page="tableau-de-bord">
+<head>
+<title>Tableau de bord · Espace pro (démo) · UAS Business | Union Auto Service</title>
+<meta name="description" content="Démonstration du tableau de bord de l'espace pro UAS : flotte, usure des pneus, commandes, interventions et documents, avec des données fictives.">
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/app.css?v=mxsv3r06">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && d.dataset.page === 'accueil') {
+        d.classList.add('intro');
+        // ?intro dans l'adresse rejoue l'ouverture complète (démonstrations)
+        if (/[?&]intro\b/.test(location.search)) sessionStorage.removeItem('uas-intro');
+        if (sessionStorage.getItem('uas-intro')) d.classList.add('intro--short');
+        // filet de sécurité : si le script principal ne démarre pas, le contenu s'affiche quand même
+        setTimeout(function () { if (!window.__uas) d.classList.remove('intro'); }, 3500);
+      }
+    } catch (e) {}
+  })();
+</script>
+<script type="module" src="../../assets/app.js?v=mxsv3r06"></script>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="UAS Business">
+<meta property="og:title" content="Tableau de bord · Espace pro (démo) · UAS Business">
+<meta property="og:description" content="Démonstration du tableau de bord de l'espace pro UAS : flotte, usure des pneus, commandes, interventions et documents, avec des données fictives.">
+<meta property="og:url" content="https://medkarimsahraoui.github.io/uas-business-apercu/espace-pro/tableau-de-bord/">
+<meta property="og:image" content="https://medkarimsahraoui.github.io/uas-business-apercu/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Semi-remorque phares allumés à l'aube : le partenaire pneumatique des entreprises qui roulent">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="dash-body">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<div class="dash" data-dash>
+  <!-- ============ BARRE LATÉRALE ============ -->
+  <aside class="dash__side" aria-label="Espace pro">
+    <a class="dash__brand" href="../../" aria-label="UAS Business, retour au site">
+      <img src="../../img/logos/uas-lockup-blanc.svg" alt="Union Auto Service" width="976" height="160">
+    </a>
+    <div class="dash__account">
+      <span class="dash__avatar" aria-hidden="true">TA</span>
+      <div><strong>Transports Atlas</strong><span>Compte de démonstration</span></div>
+    </div>
+    <nav class="dash__nav" aria-label="Rubriques">
+      <ul>
+        <li><a class="is-active" href="#contenu" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h6v6H3zM11 3h6v4h-6zM11 9h6v8h-6zM3 11h6v6H3z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Vue d'ensemble</a></li>
+        <li><button type="button" data-soon="Ma flotte"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 13V6h10v7M12 9h3.5l2.5 3v1h-6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="14.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="14.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Ma flotte</button></li>
+        <li><button type="button" data-soon="Commandes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h12l-1.2 8H5.2zM4 4 3.4 2H2M7 16.5h.01M14 16.5h.01" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Commandes<span class="dash__badge">3</span></button></li>
+        <li><button type="button" data-soon="Catalogue et stock"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Catalogue et stock</button></li>
+        <li><button type="button" data-soon="Interventions"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3.5a4 4 0 0 0-4.9 5.2L3 13.3 5.7 16l4.6-4.6a4 4 0 0 0 5.2-4.9l-2.3 2.3-2.2-.6-.6-2.2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Interventions</button></li>
+        <li><button type="button" data-soon="Contrat LPK"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 15a7 7 0 1 1 14 0" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 15 3.5-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Contrat LPK</button></li>
+        <li><button type="button" data-soon="Factures et documents"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5z M12 2.5v3h3M7.5 10h5M7.5 13h5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Factures et documents</button></li>
+      </ul>
+    </nav>
+    <div class="dash__advisor">
+      <span class="label">Votre conseiller</span>
+      <strong>Équipe UAS Business</strong>
+      <a href="tel:+212522744127">0522 74 41 27</a>
+    </div>
+    <a class="dash__logout" href="../../espace-pro/">Se déconnecter</a>
+  </aside>
+
+  <!-- ============ CONTENU ============ -->
+  <main class="dash__main" id="contenu">
+    <header class="dash__top">
+      <div>
+        <p class="label muted">Transports Atlas · Casablanca</p>
+        <h1 class="dash__title">Vue d'ensemble</h1>
+      </div>
+      <div class="dash__tools">
+        <label class="dash__search">
+          <span class="sr-only">Rechercher un véhicule, une commande, une facture</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13.2 13.2 3.8 3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input type="search" placeholder="Véhicule, commande, facture…">
+        </label>
+        <span class="dash__period">Décembre 2026</span>
+        <button class="btn btn--sm" type="button" data-soon="Nouvelle commande">Nouvelle commande</button>
+      </div>
+    </header>
+
+    <p class="dash__demo" role="note"><strong>Démonstration.</strong> Toutes les données de cette page sont fictives&nbsp;; aucune n'est reliée à un vrai compte.</p>
+    <p class="dash__soon" role="status" hidden data-soon-msg></p>
+
+    <!-- chiffres du mois -->
+    <section class="dash__kpis" aria-label="Chiffres du mois">
+      <div class="dk"><span class="label">Véhicules suivis</span><strong class="dk__v" data-count="64">64</strong><span class="dk__sub">dont 41 tracteurs</span></div>
+      <div class="dk"><span class="label">Pneus en service</span><strong class="dk__v" data-count="512">512</strong><span class="dk__sub">18 marques et dimensions</span></div>
+      <div class="dk"><span class="label">Kilomètres en décembre</span><strong class="dk__v" data-count="412380">412 380</strong><span class="dk__sub">relevés au 17 décembre</span></div>
+      <div class="dk dk--alert"><span class="label">Alertes usure</span><strong class="dk__v" data-count="7">7</strong><span class="dk__sub">sous 5 mm de sculpture</span></div>
+    </section>
+
+    <div class="dash__grid">
+      <!-- kilomètres par semaine -->
+      <section class="dc dc--chart" aria-labelledby="dc-km">
+        <div class="dc__head">
+          <h2 class="dc__title" id="dc-km">Kilomètres par semaine</h2>
+          <span class="label muted">12 dernières semaines</span>
+        </div>
+        <div class="bars" data-bars role="img" aria-label="Histogramme des kilomètres parcourus par semaine, de 78 000 à 104 000 kilomètres">
+          <div class="bars__grid" aria-hidden="true"><span>100 000</span><span>75 000</span><span>50 000</span><span>25 000</span></div>
+          <ol class="bars__cols">
+            <li style="--h:0.75;--n:0"><i></i><span>S40</span></li>
+            <li style="--h:0.8;--n:1"><i></i><span>S41</span></li>
+            <li style="--h:0.78;--n:2"><i></i><span>S42</span></li>
+            <li style="--h:0.86;--n:3"><i></i><span>S43</span></li>
+            <li style="--h:0.82;--n:4"><i></i><span>S44</span></li>
+            <li style="--h:0.9;--n:5"><i></i><span>S45</span></li>
+            <li style="--h:0.84;--n:6"><i></i><span>S46</span></li>
+            <li style="--h:0.93;--n:7"><i></i><span>S47</span></li>
+            <li style="--h:0.88;--n:8"><i></i><span>S48</span></li>
+            <li style="--h:0.97;--n:9"><i></i><span>S49</span></li>
+            <li style="--h:0.94;--n:10"><i></i><span>S50</span></li>
+            <li style="--h:1;--n:11" class="is-now"><b class="bars__v">104 200 km</b><i></i><span>S51</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- pneus à surveiller -->
+      <section class="dc" aria-labelledby="dc-wear">
+        <div class="dc__head">
+          <h2 class="dc__title" id="dc-wear">Pneus à surveiller</h2>
+          <span class="label muted">Sculpture restante</span>
+        </div>
+        <ul class="wear">
+          <li><div><strong>Tracteur 12</strong><span>Essieu 2 · gauche ext.</span></div><span class="gauge gauge--low" style="--w:0.22"><i></i></span><b class="tnum is-low">3,8 mm</b></li>
+          <li><div><strong>Porteur 07</strong><span>Essieu 1 · droite</span></div><span class="gauge gauge--low" style="--w:0.27"><i></i></span><b class="tnum is-low">4,4 mm</b></li>
+          <li><div><strong>Tracteur 31</strong><span>Essieu 3 · droite int.</span></div><span class="gauge" style="--w:0.36"><i></i></span><b class="tnum">5,9 mm</b></li>
+          <li><div><strong>Semi 18</strong><span>Essieu 2 · gauche</span></div><span class="gauge" style="--w:0.43"><i></i></span><b class="tnum">7,1 mm</b></li>
+        </ul>
+        <button class="link dc__more" type="button" data-soon="Pneus à surveiller">Planifier les remplacements
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+      </section>
+
+      <!-- commandes -->
+      <section class="dc dc--wide" aria-labelledby="dc-orders">
+        <div class="dc__head">
+          <h2 class="dc__title" id="dc-orders">Commandes en cours</h2>
+          <span class="label muted">Livraison depuis l'entrepôt de Casablanca</span>
+        </div>
+        <table class="dt">
+          <thead><tr><th scope="col">Commande</th><th scope="col">Articles</th><th scope="col">Passée le</th><th scope="col">Suivi</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>CMD-2412-118</strong></td><td>12 × 315/80 R22.5 · direction</td><td class="tnum">15/12/2026</td>
+              <td><ol class="track" aria-label="En livraison"><li class="is-done">Validée</li><li class="is-done">Préparée</li><li class="is-now">En livraison</li><li>Livrée</li></ol></td>
+            </tr>
+            <tr>
+              <td><strong>CMD-2412-121</strong></td><td>8 × 385/65 R22.5 · remorque</td><td class="tnum">16/12/2026</td>
+              <td><ol class="track" aria-label="Préparée"><li class="is-done">Validée</li><li class="is-now">Préparée</li><li>En livraison</li><li>Livrée</li></ol></td>
+            </tr>
+            <tr>
+              <td><strong>CMD-2412-124</strong></td><td>4 × 13 R22.5 · chantier</td><td class="tnum">17/12/2026</td>
+              <td><ol class="track" aria-label="Validée"><li class="is-now">Validée</li><li>Préparée</li><li>En livraison</li><li>Livrée</li></ol></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- interventions -->
+      <section class="dc" aria-labelledby="dc-jobs">
+        <div class="dc__head">
+          <h2 class="dc__title" id="dc-jobs">Interventions à venir</h2>
+          <span class="label muted">Atelier mobile et centre</span>
+        </div>
+        <ul class="jobs">
+          <li><span class="jobs__date"><b>19</b>déc.</span><div><strong>Permutation et contrôle pression</strong><span>Dépôt d'Aïn Sebaâ · 6 véhicules · atelier mobile</span></div></li>
+          <li><span class="jobs__date"><b>22</b>déc.</span><div><strong>Remplacement essieu 2, Tracteur 12</strong><span>Centre poids lourds · 8 h 30</span></div></li>
+          <li><span class="jobs__date"><b>06</b>janv.</span><div><strong>Géométrie, 3 porteurs</strong><span>Centre poids lourds · demi-journée</span></div></li>
+        </ul>
+      </section>
+
+      <!-- documents -->
+      <section class="dc" aria-labelledby="dc-docs">
+        <div class="dc__head">
+          <h2 class="dc__title" id="dc-docs">Derniers documents</h2>
+          <span class="label muted">PDF</span>
+        </div>
+        <ul class="docs">
+          <li><span class="docs__ico" aria-hidden="true">PDF</span><div><strong>Facture FA-2412-031</strong><span>Commande CMD-2411-097</span></div><button class="docs__dl" type="button" data-soon="Téléchargement des documents" aria-label="Télécharger la facture FA-2412-031"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+          <li><span class="docs__ico" aria-hidden="true">PDF</span><div><strong>Relevé kilométrique LPK</strong><span>Novembre 2026</span></div><button class="docs__dl" type="button" data-soon="Téléchargement des documents" aria-label="Télécharger le relevé kilométrique de novembre"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+          <li><span class="docs__ico" aria-hidden="true">PDF</span><div><strong>Rapport d'intervention</strong><span>Dépôt d'Aïn Sebaâ · 28 novembre</span></div><button class="docs__dl" type="button" data-soon="Téléchargement des documents" aria-label="Télécharger le rapport d'intervention du 28 novembre"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</div>
+</body>
+</html>

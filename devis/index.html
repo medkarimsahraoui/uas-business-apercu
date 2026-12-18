@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="fr" data-page="devis">
+<head>
+<title>Demande de devis · UAS Business | Union Auto Service</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demandez un devis pneumatique professionnel à Union Auto Service en quatre étapes : votre activité, vos besoins, votre parc et vos coordonnées. Un conseiller UAS Business vous rappelle.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/app.css?v=mxsv3r06">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && d.dataset.page === 'accueil') {
+        d.classList.add('intro');
+        // ?intro dans l'adresse rejoue l'ouverture complète (démonstrations)
+        if (/[?&]intro\b/.test(location.search)) sessionStorage.removeItem('uas-intro');
+        if (sessionStorage.getItem('uas-intro')) d.classList.add('intro--short');
+        // filet de sécurité : si le script principal ne démarre pas, le contenu s'affiche quand même
+        setTimeout(function () { if (!window.__uas) d.classList.remove('intro'); }, 3500);
+      }
+    } catch (e) {}
+  })();
+</script>
+<script type="module" src="../assets/app.js?v=mxsv3r06"></script>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="UAS Business">
+<meta property="og:title" content="Demande de devis · UAS Business">
+<meta property="og:description" content="Demandez un devis pneumatique professionnel à Union Auto Service en quatre étapes : votre activité, vos besoins, votre parc et vos coordonnées. Un conseiller UAS Business vous rappelle.">
+<meta property="og:url" content="https://medkarimsahraoui.github.io/uas-business-apercu/devis/">
+<meta property="og:image" content="https://medkarimsahraoui.github.io/uas-business-apercu/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Semi-remorque phares allumés à l'aube : le partenaire pneumatique des entreprises qui roulent">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../" aria-label="UAS Business, retour à l'accueil">
+      <img src="../img/logos/uas-lockup.svg" alt="Union Auto Service" width="976" height="160">
+      <span class="brand__tag label">Business</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__list">
+        <li>
+          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega-solutions" data-mega-toggle>
+            Solutions
+            <svg class="nav__chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </li>
+        <li><a class="nav__link" href="../lpk/">Location au km</a></li>
+        <li><a class="nav__link" href="../groupe/">Le groupe</a></li>
+        <li><a class="nav__link" href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <div class="header-odo" title="Votre progression sur la page, en kilomètres">
+        <span class="label">PK</span>
+        <span class="odo" data-odo="header" data-digits="2.1" data-value="0" aria-hidden="true">00,0</span>
+        <span class="label">km</span>
+      </div>
+      <a class="header-pro" href="../espace-pro/">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 17.5c.9-3.4 3.7-5.2 7-5.2s6.1 1.8 7 5.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>Espace pro</span>
+      </a>
+      <a class="btn btn--sm" href="../devis/">Demander un devis</a>
+    </div>
+  </div>
+
+  <div class="mega" id="mega-solutions" data-mega>
+    <div class="wrap mega__inner">
+      <div class="mega__col">
+        <h2 class="label">Approvisionner</h2>
+        <a class="mega__link" href="../solutions/distribution-pneumatiques/">
+          <strong>Distribution de pneumatiques <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Plus de 100 000 pneus par an, plusieurs grandes marques</span>
+        </a>
+        <a class="mega__link" href="../solutions/revendeurs/">
+          <strong>Solutions revendeurs <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Commande en ligne, stock en temps réel, suivi de livraison</span>
+        </a>
+      </div>
+      <div class="mega__col">
+        <h2 class="label">Entretenir</h2>
+        <a class="mega__link" href="../solutions/maintenance-pneumatique/">
+          <strong>Maintenance pneumatique <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Montage, parallélisme, équilibrage, diagnostic</span>
+        </a>
+        <a class="mega__link" href="../solutions/ateliers-mobiles/">
+          <strong>Ateliers mobiles <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Nos techniciens interviennent sur votre site</span>
+        </a>
+      </div>
+      <div class="mega__col">
+        <h2 class="label">Piloter</h2>
+        <a class="mega__link" href="../solutions/gestion-de-flottes/">
+          <strong>Gestion de flottes <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Le poste pneumatique de votre parc, de A à Z</span>
+        </a>
+        <a class="mega__link" href="../solutions/poids-lourds/">
+          <strong>Solutions poids lourds <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Centre spécialisé et services sur mesure pour les camions</span>
+        </a>
+      </div>
+      <a class="mega__feature" href="../lpk/">
+        <div>
+          <img src="../img/logos/lpk-blanc.svg" alt="LPK, Location de pneus au kilomètre" width="1422" height="568">
+          <p>Location de pneus au kilomètre : payez l'usage, plus le stock.</p>
+        </div>
+        <span class="link">Découvrir LPK <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="quote" aria-labelledby="quote-title">
+    <div class="wrap quote__layout">
+      <!-- ============ L'ITINÉRAIRE : quatre bornes ============ -->
+      <aside class="quote__side">
+        <p class="pk quote__pk"><span class="pk__borne" aria-hidden="true"></span>Demande de devis</p>
+        <h1 class="h2 quote__title" id="quote-title">Votre devis, en quatre bornes.</h1>
+        <p class="quote__lead">Deux minutes pour décrire votre activité. Un conseiller UAS Business vous rappelle avec une proposition construite pour votre parc.</p>
+
+        <ol class="route" data-route aria-label="Étapes de la demande">
+          <li class="route__stop is-current" data-stop="0">
+            <button class="route__btn" type="button" data-goto="0" aria-current="step">
+              <span class="route__post" aria-hidden="true"></span>
+              <span class="route__pk">PK 0</span>
+              <span class="route__name">Votre activité</span>
+              <span class="route__val" data-val="0"></span>
+            </button>
+          </li>
+          <li class="route__stop" data-stop="1">
+            <button class="route__btn" type="button" data-goto="1" disabled>
+              <span class="route__post" aria-hidden="true"></span>
+              <span class="route__pk">PK 1</span>
+              <span class="route__name">Vos besoins</span>
+              <span class="route__val" data-val="1"></span>
+            </button>
+          </li>
+          <li class="route__stop" data-stop="2">
+            <button class="route__btn" type="button" data-goto="2" disabled>
+              <span class="route__post" aria-hidden="true"></span>
+              <span class="route__pk">PK 2</span>
+              <span class="route__name">Votre parc</span>
+              <span class="route__val" data-val="2"></span>
+            </button>
+          </li>
+          <li class="route__stop" data-stop="3">
+            <button class="route__btn" type="button" data-goto="3" disabled>
+              <span class="route__post" aria-hidden="true"></span>
+              <span class="route__pk">PK 3</span>
+              <span class="route__name">Vos coordonnées</span>
+              <span class="route__val" data-val="3"></span>
+            </button>
+          </li>
+        </ol>
+
+        <div class="quote__call">
+          <span class="label muted">Plutôt par téléphone&nbsp;?</span>
+          <a class="quote__tel" href="tel:+212522744127">0522 74 41 27</a>
+        </div>
+      </aside>
+
+      <!-- ============ LE FORMULAIRE (maquette : rien n'est envoyé) ============ -->
+      <!-- les champs personnels n'ont pas d'attribut name : sans script, rien de personnel ne part dans l'adresse -->
+      <form class="quote__form" data-quote novalidate>
+        <p class="sr-only" aria-live="polite" data-live></p>
+
+        <!-- PK 0 -->
+        <fieldset class="qstep is-active" data-step="0">
+          <legend class="qstep__title"><span class="label label--red">Étape 1 sur 4</span>Quelle est votre activité&nbsp;?</legend>
+          <div class="qcards">
+            <label class="qcard">
+              <input class="qcard__input" type="radio" name="profil" value="Transporteur, gestionnaire de flotte">
+              <span class="qcard__box">
+                <span class="qcard__media"><img src="../img/photos/gestion-flotte.webp" alt="" width="1536" height="1024" style="--x: 62%"></span>
+                <span class="qcard__body"><strong>Transporteur, gestionnaire de flotte</strong><span>Maîtriser le coût pneumatique de tout un parc.</span></span>
+                <span class="qcheck" aria-hidden="true"></span>
+              </span>
+            </label>
+            <label class="qcard">
+              <input class="qcard__input" type="radio" name="profil" value="Poids lourds, BTP, transport routier">
+              <span class="qcard__box">
+                <span class="qcard__media"><img src="../img/photos/poids-lourds-chantier.webp" alt="" width="1536" height="1024"></span>
+                <span class="qcard__body"><strong>Poids lourds, BTP, transport routier</strong><span>Des pneus taillés pour la charge.</span></span>
+                <span class="qcheck" aria-hidden="true"></span>
+              </span>
+            </label>
+            <label class="qcard">
+              <input class="qcard__input" type="radio" name="profil" value="Revendeur, garage, centre auto">
+              <span class="qcard__box">
+                <span class="qcard__media"><img src="../img/photos/revendeur-tablette.webp" alt="" width="1536" height="1024"></span>
+                <span class="qcard__body"><strong>Revendeur, garage, centre auto</strong><span>Commander en volume, voir le stock en temps réel.</span></span>
+                <span class="qcheck" aria-hidden="true"></span>
+              </span>
+            </label>
+            <label class="qcard">
+              <input class="qcard__input" type="radio" name="profil" value="Achats, direction financière">
+              <span class="qcard__box">
+                <span class="qcard__media"><img src="../img/photos/achats-bureau.webp" alt="" width="1536" height="1024" style="--x: 38%"></span>
+                <span class="qcard__body"><strong>Achats, direction financière</strong><span>Un coût pneumatique prévisible, au kilomètre.</span></span>
+                <span class="qcheck" aria-hidden="true"></span>
+              </span>
+            </label>
+          </div>
+          <p class="field__err qstep__err" data-err hidden></p>
+          <div class="qnav">
+            <button class="btn" type="button" data-next>Continuer
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- PK 1 -->
+        <fieldset class="qstep" data-step="1">
+          <legend class="qstep__title"><span class="label label--red">Étape 2 sur 4</span>De quoi avez-vous besoin&nbsp;?</legend>
+          <p class="qstep__hint">Plusieurs choix possibles.</p>
+          <div class="qneeds">
+            <label class="qneed">
+              <input class="qcard__input" type="checkbox" name="besoin" value="distribution">
+              <span class="qneed__box"><span class="label">01</span><strong>Distribution de pneumatiques</strong><span>Stock disponible à Casablanca, livraison suivie.</span><span class="qcheck qcheck--sq" aria-hidden="true"></span></span>
+            </label>
+            <label class="qneed">
+              <input class="qcard__input" type="checkbox" name="besoin" value="revendeurs">
+              <span class="qneed__box"><span class="label">02</span><strong>Solutions revendeurs</strong><span>Stock visible en temps réel, commandes en volume.</span><span class="qcheck qcheck--sq" aria-hidden="true"></span></span>
+            </label>
+            <label class="qneed">
+              <input class="qcard__input" type="checkbox" name="besoin" value="maintenance">
+              <span class="qneed__box"><span class="label">03</span><strong>Maintenance pneumatique</strong><span>Parallélisme, équilibrage, diagnostic d'usure.</span><span class="qcheck qcheck--sq" aria-hidden="true"></span></span>
+            </label>
+            <label class="qneed">
+              <input class="qcard__input" type="checkbox" name="besoin" value="ateliers-mobiles">
+              <span class="qneed__box"><span class="label">04</span><strong>Ateliers mobiles</strong><span>Montage et remplacement sur votre site.</span><span class="qcheck qcheck--sq" aria-hidden="true"></span></span>
+            </label>
+            <label class="qneed">
+              <input class="qcard__input" type="checkbox" name="besoin" value="flottes">
+              <span class="qneed__box"><span class="label">05</span><strong>Gestion de flottes</strong><span>Zéro stock à gérer, un interlocuteur dédié.</span><span class="qcheck qcheck--sq" aria-hidden="true"></span></span>
+            </label>
+            <label class="qneed">
+              <input class="qcard__input" type="checkbox" name="besoin" value="poids-lourds">
+              <span class="qneed__box"><span class="label">06</span><strong>Solutions poids lourds</strong><span>Centre spécialisé, montage au centre ou sur site.</span><span class="qcheck qcheck--sq" aria-hidden="true"></span></span>
+            </label>
+            <label class="qneed qneed--lpk">
+              <input class="qcard__input" type="checkbox" name="besoin" value="lpk">
+              <span class="qneed__box">
+                <img class="qneed__logo" src="../img/logos/lpk-blanc.svg" alt="" width="1422" height="568">
+                <strong>Location de pneus au kilomètre</strong><span>Vos pneus deviennent un coût au kilomètre parcouru, entretien compris.</span>
+                <span class="qcheck qcheck--sq" aria-hidden="true"></span>
+              </span>
+            </label>
+          </div>
+          <p class="field__err qstep__err" data-err hidden></p>
+          <div class="qnav">
+            <button class="qback" type="button" data-prev>Retour</button>
+            <button class="btn" type="button" data-next>Continuer
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- PK 2 -->
+        <fieldset class="qstep" data-step="2">
+          <legend class="qstep__title"><span class="label label--red">Étape 3 sur 4</span>Parlons de votre parc.</legend>
+
+          <div class="qgroup" role="radiogroup" aria-labelledby="q-size">
+            <p class="field__label" id="q-size">Combien de véhicules&nbsp;?</p>
+            <div class="qseg">
+              <label class="qchip"><input class="qcard__input" type="radio" name="parc" value="Moins de 10 véhicules"><span>Moins de 10</span></label>
+              <label class="qchip"><input class="qcard__input" type="radio" name="parc" value="10 à 50 véhicules"><span>10 à 50</span></label>
+              <label class="qchip"><input class="qcard__input" type="radio" name="parc" value="50 à 200 véhicules"><span>50 à 200</span></label>
+              <label class="qchip"><input class="qcard__input" type="radio" name="parc" value="Plus de 200 véhicules"><span>Plus de 200</span></label>
+              <label class="qchip"><input class="qcard__input" type="radio" name="parc" value="Pas de parc (revendeur)"><span>Pas de parc</span></label>
+            </div>
+          </div>
+
+          <div class="qgroup" role="group" aria-labelledby="q-kind">
+            <p class="field__label" id="q-kind">Quels véhicules&nbsp;? <span class="muted">(facultatif)</span></p>
+            <div class="qseg">
+              <label class="qchip"><input class="qcard__input" type="checkbox" name="vehicule" value="Tracteurs et semi-remorques"><span>Tracteurs et semi-remorques</span></label>
+              <label class="qchip"><input class="qcard__input" type="checkbox" name="vehicule" value="Porteurs"><span>Porteurs</span></label>
+              <label class="qchip"><input class="qcard__input" type="checkbox" name="vehicule" value="Utilitaires"><span>Utilitaires</span></label>
+              <label class="qchip"><input class="qcard__input" type="checkbox" name="vehicule" value="Engins de chantier"><span>Engins de chantier</span></label>
+              <label class="qchip"><input class="qcard__input" type="checkbox" name="vehicule" value="Véhicules légers"><span>Véhicules légers</span></label>
+            </div>
+          </div>
+
+          <div class="qgroup qkm">
+            <div class="qkm__head">
+              <label class="field__label" for="q-km">Kilométrage annuel moyen par véhicule</label>
+              <output class="qkm__out" for="q-km" data-km-out><span data-km-val>90 000</span> km</output>
+            </div>
+            <input class="qkm__range" id="q-km" type="range" name="km" min="10000" max="250000" step="5000" value="90000" data-km>
+            <div class="qkm__scale" aria-hidden="true"><span>10 000</span><span>130 000</span><span>250 000</span></div>
+          </div>
+
+          <div class="field qgroup">
+            <label class="field__label" for="q-city">Villes ou sites à servir <span class="muted">(facultatif)</span></label>
+            <input class="field__input" id="q-city" type="text" autocomplete="off" placeholder="Casablanca, Tanger, Agadir…">
+          </div>
+
+          <p class="field__err qstep__err" data-err hidden></p>
+          <div class="qnav">
+            <button class="qback" type="button" data-prev>Retour</button>
+            <button class="btn" type="button" data-next>Continuer
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- PK 3 -->
+        <fieldset class="qstep" data-step="3">
+          <legend class="qstep__title"><span class="label label--red">Étape 4 sur 4</span>Où vous répondre&nbsp;?</legend>
+          <div class="form__grid">
+            <div class="field">
+              <label class="field__label" for="q-company">Société</label>
+              <input class="field__input" id="q-company" type="text" autocomplete="organization" required aria-describedby="q-company-err">
+              <p class="field__err" id="q-company-err" hidden></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="q-name">Nom et prénom</label>
+              <input class="field__input" id="q-name" type="text" autocomplete="name" required aria-describedby="q-name-err">
+              <p class="field__err" id="q-name-err" hidden></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="q-email">E-mail professionnel</label>
+              <input class="field__input" id="q-email" type="email" autocomplete="email" inputmode="email" required aria-describedby="q-email-err">
+              <p class="field__err" id="q-email-err" hidden></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="q-tel">Téléphone</label>
+              <input class="field__input" id="q-tel" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="q-tel-err">
+              <p class="field__err" id="q-tel-err" hidden></p>
+            </div>
+            <div class="field field--wide">
+              <label class="field__label" for="q-role">Fonction <span class="muted">(facultatif)</span></label>
+              <input class="field__input" id="q-role" type="text" autocomplete="organization-title" placeholder="Responsable de parc, acheteur, gérant…">
+            </div>
+            <div class="field field--wide">
+              <label class="field__label" for="q-msg">Précisions <span class="muted">(facultatif)</span></label>
+              <textarea class="field__input field__area" id="q-msg" rows="3" placeholder="Dimensions, quantités, délais, contrat en cours…"></textarea>
+            </div>
+          </div>
+          <label class="check qconsent">
+            <input type="checkbox" required aria-describedby="q-consent-err" data-consent>
+            <span>J'accepte d'être recontacté par Union Auto Service au sujet de cette demande.</span>
+          </label>
+          <p class="field__err" id="q-consent-err" hidden></p>
+          <div class="qnav">
+            <button class="qback" type="button" data-prev>Retour</button>
+            <button class="btn" type="submit">Envoyer ma demande
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+        </fieldset>
+
+        <!-- arrivée -->
+        <div class="qdone" data-done hidden tabindex="-1">
+          <p class="pk"><span class="pk__borne" aria-hidden="true"></span>PK 3 · Arrivée</p>
+          <h2 class="h2 qdone__title">Votre demande est prête.</h2>
+          <p class="form__notice">Maquette&nbsp;: rien n'a été envoyé. Sur le site définitif, cette demande arrivera directement à l'équipe UAS Business, qui vous rappellera.</p>
+          <dl class="qdone__recap" data-recap></dl>
+          <div class="qnav">
+            <a class="btn" href="../">Revenir à l'accueil
+              <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </a>
+            <button class="qback" type="button" data-restart>Faire une autre demande</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="footer__brand" href="../" aria-label="UAS Business, retour à l'accueil">
+        <img src="../img/logos/uas-lockup-blanc.svg" alt="Union Auto Service" width="976" height="160">
+      </a>
+      <p class="footer__claim">Le partenaire pneumatique des entreprises qui roulent.</p>
+      <a class="btn" href="../devis/">Demander un devis
+        <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h2 class="label">Solutions</h2>
+        <ul>
+          <li><a href="../solutions/distribution-pneumatiques/">Distribution de pneumatiques</a></li>
+          <li><a href="../solutions/revendeurs/">Solutions revendeurs</a></li>
+          <li><a href="../solutions/gestion-de-flottes/">Gestion de flottes</a></li>
+          <li><a href="../solutions/poids-lourds/">Solutions poids lourds</a></li>
+          <li><a href="../solutions/maintenance-pneumatique/">Maintenance pneumatique</a></li>
+          <li><a href="../solutions/ateliers-mobiles/">Ateliers mobiles</a></li>
+          <li><a href="../lpk/">Solutions LPK</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="label">Professionnels</h2>
+        <ul>
+          <li><a href="../devis/">Demande de devis</a></li>
+          <li><a href="../espace-pro/">Espace professionnel</a></li>
+          <li><a href="../espace-pro/tableau-de-bord/">Tableaux de bord</a></li>
+          <li><a href="../groupe/">Le groupe UAS</a></li>
+          <li><a href="../contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="label">Téléphone</h2>
+        <ul class="tnum">
+          <li><a href="tel:+212522744127">0522 74 41 27</a></li>
+          <li><a href="tel:+212522812725">0522 81 27 25</a></li>
+          <li><a href="tel:+212522802101">0522 80 21 01</a></li>
+          <li><a href="tel:+212522802102">0522 80 21 02</a></li>
+          <li><a href="mailto:uas@uas.ma">uas@uas.ma</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="label">Nos sites</h2>
+        <ul class="footer__sites">
+          <li><strong>Aïn Harrouda</strong>Km 17,5, route principale</li>
+          <li><strong>Riad El Ali</strong>250, avenue 2 Mars</li>
+          <li><strong>Drissia</strong>415-419, avenue Abdellah Senhaji</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Union Auto Service · UAS Business</span>
+      <span>Site réservé aux professionnels. Particuliers&nbsp;: <a class="footer__link" href="https://uas.ma/">uas.ma</a></span>
+      <a class="footer__link" href="../mentions-legales/">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

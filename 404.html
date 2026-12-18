@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr" data-page="introuvable">
+<head>
+<title>Page introuvable · UAS Business | Union Auto Service</title>
+<meta name="description" content="Cette page n'existe pas ou a changé d'adresse. Retrouvez les solutions pneumatiques professionnelles d'Union Auto Service depuis l'accueil.">
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="/uas-business-apercu/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/uas-business-apercu/assets/app.css?v=mxsv3r06">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && d.dataset.page === 'accueil') {
+        d.classList.add('intro');
+        // ?intro dans l'adresse rejoue l'ouverture complète (démonstrations)
+        if (/[?&]intro\b/.test(location.search)) sessionStorage.removeItem('uas-intro');
+        if (sessionStorage.getItem('uas-intro')) d.classList.add('intro--short');
+        // filet de sécurité : si le script principal ne démarre pas, le contenu s'affiche quand même
+        setTimeout(function () { if (!window.__uas) d.classList.remove('intro'); }, 3500);
+      }
+    } catch (e) {}
+  })();
+</script>
+<script type="module" src="/uas-business-apercu/assets/app.js?v=mxsv3r06"></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="brand" href="/uas-business-apercu/" aria-label="UAS Business, retour à l'accueil">
+      <img src="/uas-business-apercu/img/logos/uas-lockup.svg" alt="Union Auto Service" width="976" height="160">
+      <span class="brand__tag label">Business</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__list">
+        <li>
+          <button class="nav__link" type="button" aria-expanded="false" aria-controls="mega-solutions" data-mega-toggle>
+            Solutions
+            <svg class="nav__chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </li>
+        <li><a class="nav__link" href="/uas-business-apercu/lpk/">Location au km</a></li>
+        <li><a class="nav__link" href="/uas-business-apercu/groupe/">Le groupe</a></li>
+        <li><a class="nav__link" href="/uas-business-apercu/contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <div class="header-odo" title="Votre progression sur la page, en kilomètres">
+        <span class="label">PK</span>
+        <span class="odo" data-odo="header" data-digits="2.1" data-value="0" aria-hidden="true">00,0</span>
+        <span class="label">km</span>
+      </div>
+      <a class="header-pro" href="/uas-business-apercu/espace-pro/">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 17.5c.9-3.4 3.7-5.2 7-5.2s6.1 1.8 7 5.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>Espace pro</span>
+      </a>
+      <a class="btn btn--sm" href="/uas-business-apercu/devis/">Demander un devis</a>
+    </div>
+  </div>
+
+  <div class="mega" id="mega-solutions" data-mega>
+    <div class="wrap mega__inner">
+      <div class="mega__col">
+        <h2 class="label">Approvisionner</h2>
+        <a class="mega__link" href="/uas-business-apercu/solutions/distribution-pneumatiques/">
+          <strong>Distribution de pneumatiques <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Plus de 100 000 pneus par an, plusieurs grandes marques</span>
+        </a>
+        <a class="mega__link" href="/uas-business-apercu/solutions/revendeurs/">
+          <strong>Solutions revendeurs <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Commande en ligne, stock en temps réel, suivi de livraison</span>
+        </a>
+      </div>
+      <div class="mega__col">
+        <h2 class="label">Entretenir</h2>
+        <a class="mega__link" href="/uas-business-apercu/solutions/maintenance-pneumatique/">
+          <strong>Maintenance pneumatique <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Montage, parallélisme, équilibrage, diagnostic</span>
+        </a>
+        <a class="mega__link" href="/uas-business-apercu/solutions/ateliers-mobiles/">
+          <strong>Ateliers mobiles <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Nos techniciens interviennent sur votre site</span>
+        </a>
+      </div>
+      <div class="mega__col">
+        <h2 class="label">Piloter</h2>
+        <a class="mega__link" href="/uas-business-apercu/solutions/gestion-de-flottes/">
+          <strong>Gestion de flottes <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Le poste pneumatique de votre parc, de A à Z</span>
+        </a>
+        <a class="mega__link" href="/uas-business-apercu/solutions/poids-lourds/">
+          <strong>Solutions poids lourds <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></strong>
+          <span>Centre spécialisé et services sur mesure pour les camions</span>
+        </a>
+      </div>
+      <a class="mega__feature" href="/uas-business-apercu/lpk/">
+        <div>
+          <img src="/uas-business-apercu/img/logos/lpk-blanc.svg" alt="LPK, Location de pneus au kilomètre" width="1422" height="568">
+          <p>Location de pneus au kilomètre : payez l'usage, plus le stock.</p>
+        </div>
+        <span class="link">Découvrir LPK <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="lost" aria-labelledby="lost-title">
+    <div class="wrap lost__inner">
+      <div class="lost__copy">
+        <p class="pk lost__pk"><span class="pk__borne" aria-hidden="true"></span>Hors itinéraire</p>
+        <h1 class="h-hero lost__title" id="lost-title">Cette route ne mène <span class="nowrap">nulle part.</span></h1>
+        <p class="lead lost__lead">La page demandée n'existe pas ou a changé d'adresse. Reprenez l'itinéraire depuis l'accueil, ou appelez directement notre équipe professionnelle.</p>
+        <div class="lost__ctas">
+          <a class="btn" href="/uas-business-apercu/">Revenir à l'accueil
+            <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="tel:+212522744127">Appeler le 0522 74 41 27</a>
+        </div>
+      </div>
+      <figure class="lost__post" aria-hidden="true">
+        <svg viewBox="0 0 240 380">
+          <defs>
+            <clipPath id="post-shape"><path d="M24 380 V124 A96 96 0 0 1 216 124 V380 Z"/></clipPath>
+          </defs>
+          <g clip-path="url(#post-shape)">
+            <rect x="0" y="0" width="240" height="380" fill="#fff"/>
+            <rect x="0" y="0" width="240" height="150" fill="#EC1E25"/>
+          </g>
+          <path d="M24 380 V124 A96 96 0 0 1 216 124 V380" fill="none" stroke="#231F20" stroke-width="4"/>
+          <text x="120" y="112" text-anchor="middle" class="lost__post-road">UAS</text>
+          <text x="120" y="262" text-anchor="middle" class="lost__post-num">404</text>
+          <text x="120" y="300" text-anchor="middle" class="lost__post-unit">km</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="footer__brand" href="/uas-business-apercu/" aria-label="UAS Business, retour à l'accueil">
+        <img src="/uas-business-apercu/img/logos/uas-lockup-blanc.svg" alt="Union Auto Service" width="976" height="160">
+      </a>
+      <p class="footer__claim">Le partenaire pneumatique des entreprises qui roulent.</p>
+      <a class="btn" href="/uas-business-apercu/devis/">Demander un devis
+        <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h2 class="label">Solutions</h2>
+        <ul>
+          <li><a href="/uas-business-apercu/solutions/distribution-pneumatiques/">Distribution de pneumatiques</a></li>
+          <li><a href="/uas-business-apercu/solutions/revendeurs/">Solutions revendeurs</a></li>
+          <li><a href="/uas-business-apercu/solutions/gestion-de-flottes/">Gestion de flottes</a></li>
+          <li><a href="/uas-business-apercu/solutions/poids-lourds/">Solutions poids lourds</a></li>
+          <li><a href="/uas-business-apercu/solutions/maintenance-pneumatique/">Maintenance pneumatique</a></li>
+          <li><a href="/uas-business-apercu/solutions/ateliers-mobiles/">Ateliers mobiles</a></li>
+          <li><a href="/uas-business-apercu/lpk/">Solutions LPK</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="label">Professionnels</h2>
+        <ul>
+          <li><a href="/uas-business-apercu/devis/">Demande de devis</a></li>
+          <li><a href="/uas-business-apercu/espace-pro/">Espace professionnel</a></li>
+          <li><a href="/uas-business-apercu/espace-pro/tableau-de-bord/">Tableaux de bord</a></li>
+          <li><a href="/uas-business-apercu/groupe/">Le groupe UAS</a></li>
+          <li><a href="/uas-business-apercu/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="label">Téléphone</h2>
+        <ul class="tnum">
+          <li><a href="tel:+212522744127">0522 74 41 27</a></li>
+          <li><a href="tel:+212522812725">0522 81 27 25</a></li>
+          <li><a href="tel:+212522802101">0522 80 21 01</a></li>
+          <li><a href="tel:+212522802102">0522 80 21 02</a></li>
+          <li><a href="mailto:uas@uas.ma">uas@uas.ma</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="label">Nos sites</h2>
+        <ul class="footer__sites">
+          <li><strong>Aïn Harrouda</strong>Km 17,5, route principale</li>
+          <li><strong>Riad El Ali</strong>250, avenue 2 Mars</li>
+          <li><strong>Drissia</strong>415-419, avenue Abdellah Senhaji</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Union Auto Service · UAS Business</span>
+      <span>Site réservé aux professionnels. Particuliers&nbsp;: <a class="footer__link" href="https://uas.ma/">uas.ma</a></span>
+      <a class="footer__link" href="/uas-business-apercu/mentions-legales/">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
